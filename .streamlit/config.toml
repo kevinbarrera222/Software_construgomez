@@ -1,0 +1,35 @@
+[server]
+# Si el celular pierde la señal, la sesión (y lo que se estaba escribiendo) se guarda
+# hasta 1 hora en vez de 2 minutos, para no tener que volver a entrar.
+disconnectedSessionTTL = 3600
+
+[client]
+# Oculta el botón "Deploy" y el menú de desarrollador de Streamlit
+toolbarMode = "minimal"
+
+[theme]
+# Estilo "Corporativo PRO": azul marino y blanco, letra IBM Plex Sans, esquinas de 8 px.
+# Letra un poco más grande para que se lea bien en el celular
+baseFontSize = 17
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap, sans-serif"
+primaryColor = "#2563EB"
+backgroundColor = "#F4F6F9"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B1F3A"
+linkColor = "#1D4ED8"
+borderColor = "#E2E8F0"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+chartCategoricalColors = ["#2563EB", "#0B2545", "#60A5FA", "#15803D", "#F59E0B"]
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeHeaderTextColor = "#5B6B82"
+dataframeBorderColor = "#E2E8F0"
+
+[theme.sidebar]
+backgroundColor = "#0B2545"
+secondaryBackgroundColor = "#13315C"
+textColor = "#E6EDF7"
+borderColor = "#2B4A75"
+primaryColor = "#60A5FA"

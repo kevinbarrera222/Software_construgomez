@@ -1,0 +1,10 @@
+# Datos reales y secretos: NUNCA se suben
+datos/
+*.db
+*.sqlite
+*.xlsx
+*.csv
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
